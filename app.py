@@ -21,4 +21,4 @@ def get_hit_count():
 @app.route('/')
 def hello():
     count = get_hit_count()
-    return f'Сторінка відкривалась: {count} разів (оновлено через CI/CD!)\n'
+    return f'Сторінка відкривалась: {count} разів Lab6\n'
